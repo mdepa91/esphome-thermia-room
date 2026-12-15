@@ -11,7 +11,8 @@ Without a room sensor the pump only guesses the room temperature from its heatin
 curve on the fly to hold the setpoint. The room factor setting decides how strongly it reacts.
 
 **Status:** working on a Thermia heat pump since 2026-10. The pump accepts the frames, clears the room sensor
-alarm, shows the temperature and uses the setpoint.
+alarm, shows the temperature and uses the setpoint. Confirmed by users on a [Thermia Diplomat G3
+(2018)](https://github.com/mdepa91/esphome-thermia-room/issues/2) as well.
 
 **Dashboard:** [thermia-heatpump-card](https://github.com/mdepa91/ha-thermia-heatpump-card) is a Lovelace card that draws the whole pump
 and has − / + buttons for this setpoint. The component publishes a *Thermia room card map* entity, so the card finds
@@ -40,8 +41,10 @@ the room temperature and the setpoint after you pick the ESPHome device.
 ### Compatibility
 
 The room sensor port and protocol are shared by heat pumps with the Danfoss/Thermia controller of that era:
-- Thermia Diplomat, Diplomat Optimum, Duo, Legend;
+- Thermia Diplomat, Diplomat G3, Diplomat Optimum, Duo, Legend;
 - Danfoss DHP-H / DHP-C / DHP-L.
+
+User-confirmed on a Thermia Diplomat G3 (2018): [issue #2](https://github.com/mdepa91/esphome-thermia-room/issues/2).
 
 The original sensor for these pumps is **086U6003**, sold as a Thermia or Danfoss room sensor. It has an LCD and
 buttons. Newer Thermia iTec / Atec / Calibra pumps use a different bus (RS485) and are not supported.
